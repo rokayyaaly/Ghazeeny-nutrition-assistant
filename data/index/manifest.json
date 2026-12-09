@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "saved_at": "2026-12-09T03:49:29+00:00",
+  "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_size": 800,
+  "overlap": 150,
+  "num_chunks": 7,
+  "documents": [
+    {
+      "doc_id": "dcfb01ce0",
+      "name": "ch01_macronutrients.md",
+      "source_type": "txt",
+      "status": "indexed",
+      "num_chunks": 2,
+      "num_pages": 1,
+      "num_chars": 1117,
+      "size_bytes": 1132,
+      "content_hash": "cfb01ce0b9e4f96eda3cf789f9671ab134ec54e4eaa8e49859f12cf0651bf7d5",
+      "added_at": "2026-12-09T03:48:30+00:00",
+      "error": null,
+      "warnings": []
+    },
+    {
+      "doc_id": "d08f81270",
+      "name": "ch02_micronutrients.md",
+      "source_type": "txt",
+      "status": "indexed",
+      "num_chunks": 2,
+      "num_pages": 1,
+      "num_chars": 1326,
+      "size_bytes": 1341,
+      "content_hash": "08f8127036dd6e3439a4c9efaa56349f98280b710ba82df831a37af5252efef8",
+      "added_at": "2026-12-09T03:49:29+00:00",
+      "error": null,
+      "warnings": []
+    },
+    {
+      "doc_id": "d44c67eaa",
+      "name": "ch03_proteins.md",
+      "source_type": "txt",
+      "status": "indexed",
+      "num_chunks": 2,
+      "num_pages": 1,
+      "num_chars": 1064,
+      "size_bytes": 1079,
+      "content_hash": "44c67eaa664722981b59a23b28230995dad113feb1bc6b8aa2ae559ca750a6eb",
+      "added_at": "2026-12-09T03:49:29+00:00",
+      "error": null,
+      "warnings": []
+    },
+    {
+      "doc_id": "d8d005dd8",
+      "name": "ch04_energy_balance.md",
+      "source_type": "txt",
+      "status": "indexed",
+      "num_chunks": 1,
+      "num_pages": 1,
+      "num_chars": 835,
+      "size_bytes": 849,
+      "content_hash": "8d005dd8ccbb68b6b2df15272c68670b27be9aad59f3ec3c4b18c19693aa5050",
+      "added_at": "2026-12-09T03:49:29+00:00",
+      "error": null,
+      "warnings": []
+    }
+  ]
+}
